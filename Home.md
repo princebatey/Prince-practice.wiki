@@ -1,0 +1,2 @@
+Welcome to the Prince-practice wiki!
+learning Js, Vue.js and Nuxt.js with geolocation (Jso API) to make an application to help people to remember when to throw away their trash regarding the nature of the. For example if it's a burnable trash it should be everyday and for others to plan for example for plastic and bottle trashes it's twice a week Wednesday and Saturday and for big trashes  
